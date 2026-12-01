@@ -9,6 +9,6 @@ Developer in Calgary. I build web apps with React, TypeScript and Node.js.
 
 That code is private, so this account is mostly school and side projects. The main one is **[Greenery](https://github.com/Denver-T/greenery)**, my SAIT capstone: a web and mobile platform for a plant maintenance company. I built most of its Express/MySQL API and deployed it on Azure.
 
-LinkdIn: linkedin.com/in/denver-timlick/
+[LinkdIn: linkedin.com/in/denver-timlick/](https://www.linkedin.com/in/denver-timlick/)
 
 denvertimlick@gmail.com
